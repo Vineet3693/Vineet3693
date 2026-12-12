@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:2563EB&text=Vineet%20Yadav&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Engineer%20%7C%20Applied%20AI%20%7C%20Agentic%20Systems&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Vneet Yadav header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:164E63,100:2563EB&text=Vineet%20Yadav&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Engineer%20%7C%20Applied%20AI%20%7C%20Agentic%20Systems&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Vineet Yadav header" />
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Practical+AI+Systems;Agentic+AI+%7C+RAG+%7C+Machine+Learning;Research+%2B+Engineering+%2B+Experimentation" alt="Animated introduction" />
 <br/><br/>
